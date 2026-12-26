@@ -8,6 +8,7 @@
   <a href="https://linkedin.com/in/kaustubh-narayankar-6651a9249"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square" alt="LinkedIn"></a>
   <a href="https://drive.google.com/file/d/1__EnWTJwcvdrQEtoFJfzudKzDM48b55z/view"><img src="https://img.shields.io/badge/Resume-2ea44f?style=flat-square&logo=googledrive&logoColor=white" alt="Resume"></a>
   <a href="https://kaggle.com/kaustubh1299"><img src="https://img.shields.io/badge/Kaggle-20beff?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
+  <a href="https://medium.com/@kaustubh.n007"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://substack.com/@kaustubhsn12"><img src="https://img.shields.io/badge/Substack-ff6719?style=flat-square&logo=substack&logoColor=white" alt="Substack"></a>
   <a href="https://twitter.com/kaustubh_sn"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
   <a href="mailto:k.narayankar3030@gmail.com"><img src="https://img.shields.io/badge/Email-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -57,6 +58,12 @@ I turn messy data into decisions: dashboards, forecasting models and AI tools th
 - Forage job simulations: BCG, PwC, Deloitte
 
 </details>
+
+## ✍️ Writing
+
+- [Building an AI-powered WhatsApp notification router in a 24-hour HackerRank hackathon](https://medium.com/@kaustubh.n007/building-an-ai-powered-whatsapp-message-notification-router-in-the-24-hour-hackerrank-orchestrate-bbc38336dd59)
+- [Building a RAG project with solar system facts: what I learned](https://medium.com/@kaustubh.n007/building-a-rag-project-with-solar-system-facts-what-i-learned-ea1411e30ea8)
+- [PM2.5 vs PM10: the real pollutant behind India’s air crisis](https://medium.com/@kaustubh.n007/pm2-5-vs-pm10-the-real-pollutant-behind-indias-air-crisis-199d8e69c399)
 
 ## 📈 Activity
 
