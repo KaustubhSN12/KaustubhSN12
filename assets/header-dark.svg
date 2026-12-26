@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Kaustubh Narayankar, data analyst, business analyst, BI developer, data scientist, AI builder">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.r{font-size:24px;fill:#3b9eff;font-weight:600;opacity:0;animation:role 12.5s infinite}
+@keyframes role{0%{opacity:0;transform:translateY(8px)}3%,17%{opacity:1;transform:none}20%,100%{opacity:0}}
+.obs{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 10s ease-in-out infinite}
+@keyframes draw{35%,100%{stroke-dashoffset:0}}
+.fc{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:fan 10s ease-out infinite}
+@keyframes fan{0%,35%{transform:scaleX(0);opacity:1}60%,92%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@media (prefers-reduced-motion:reduce){.r,.obs,.fc{animation:none}.r:first-of-type{opacity:1}.obs{stroke-dashoffset:0}.fc{transform:none}}
+</style>
+<defs><linearGradient id="aqi" x1="480" x2="700" y1="0" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#2fb463"/><stop offset=".35" stop-color="#e8b923"/><stop offset=".65" stop-color="#f0832c"/><stop offset="1" stop-color="#e04848"/></linearGradient></defs>
+<rect width="900" height="280" rx="14" fill="#0f1b2d"/><line x1="480" x2="868" y1="60" y2="60" stroke="#1e2e48"/><line x1="480" x2="868" y1="105" y2="105" stroke="#1e2e48"/><line x1="480" x2="868" y1="150" y2="150" stroke="#1e2e48"/><line x1="480" x2="868" y1="195" y2="195" stroke="#1e2e48"/><line x1="480" x2="868" y1="240" y2="240" stroke="#1e2e48"/>
+<text x="44" y="100" font-size="38" font-weight="700" fill="#f2f6fc">Kaustubh Narayankar</text>
+<text class="r" x="44" y="146" style="animation-delay:0.0s">Data Analyst</text><text class="r" x="44" y="146" style="animation-delay:2.5s">Business Analyst</text><text class="r" x="44" y="146" style="animation-delay:5.0s">Power BI and BI Developer</text><text class="r" x="44" y="146" style="animation-delay:7.5s">Data Scientist</text><text class="r" x="44" y="146" style="animation-delay:10.0s">AI / GenAI Builder</text>
+<text x="44" y="188" font-size="16" fill="#9fb0c8">M.Sc. Data Science, Mumbai</text>
+<text x="44" y="212" font-size="16" fill="#9fb0c8">Open to Pune and remote</text>
+<path class="fc" d="M700 120 C730 100 760 80 790 78 S840 55 868 45 L868 215 C840 205 815 185 790 180 S730 140 700 120Z" fill="#3b9eff" opacity=".22"/>
+<path class="obs" pathLength="1" d="M480 205 C500 190 510 220 530 200 S560 140 580 162 S615 195 635 155 S675 90 700 120" fill="none" stroke="url(#aqi)" stroke-width="3.5" stroke-linecap="round"/>
+<path class="fc" d="M700 120 C730 135 745 110 775 122 S825 150 868 125" fill="none" stroke="#3b9eff" stroke-width="3" stroke-dasharray="7 6"/>
+<text x="868" y="264" text-anchor="end" font-size="12" fill="#9fb0c8">Illustrative 24-hour AQI forecast with Q10 to Q90 band</text>
+</svg>
